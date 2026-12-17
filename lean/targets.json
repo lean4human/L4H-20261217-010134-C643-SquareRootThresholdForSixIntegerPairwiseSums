@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010134-C643-SquareRootThresholdForSixIntegerPairwiseSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "408ebd6eda24d58194976d7446ace2f11a34b2a4eda51265607f499dfaf2f93d",
+      "source": {
+        "revision": "1f2acfabb511d6e4820b1176b4fb040584fad8fb",
+        "path": "README.md",
+        "sha256": "df527eafad5f9f779835565e67230d7bf4cf1d1f03fc7d17c73ddeb9b4cea2b7",
+        "authors": [
+          "S. L. G. Choi",
+          "Paul Erdős",
+          "Endre Szemerédi"
+        ],
+        "locator": "Choi, Erdős and Szemerédi, Acta Arithmetica 27 (1975), Section 1, Theorem 4 and its proof, printed pages 40–42.",
+        "prior_credit": "Choi, Erdős and Szemerédi proved both bounds. Van Doorn explicitly checked that the Sidon-set lower-bound construction applies to distinct integer witnesses of either sign."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist real constants $c,C>0$ and a positive integer $N_0$ such that every integer $N\\ge N_0$ satisfies $c\\sqrt{N}\\le g_6(N)\\le C\\sqrt{N}$.",
+          "title": "Erdős Problem 866 on the square-root threshold for six integers",
+          "value": "This captures both directions of the growth estimate, including obstructions at a positive multiple of the square root."
+        },
+        "zh": {
+          "statement": "存在实常数 $c,C>0$ 和正整数 $N_0$，使每个整数 $N\\ge N_0$ 均满足 $c\\sqrt{N}\\le g_6(N)\\le C\\sqrt{N}$。",
+          "title": "埃尔德什第 866 题中六个整数的两两和阈值的平方根增长阶",
+          "value": "这同时刻画了阈值的上下界，包括由平方根的正倍数给出的下界。"
+        }
+      }
+    }
+  }
 }
